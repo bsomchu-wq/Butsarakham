@@ -2,7 +2,7 @@ body {
   background-image: url();
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-
+@media(max-width:768px){
 .system {
   background-color: rgb(250, 121, 15);
   position: sticky;
@@ -271,4 +271,5 @@ h5 {
   flex-direction: row;
   margin-left: -10px;
   margin-top: -5px;
+}
 }
