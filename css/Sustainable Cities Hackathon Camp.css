@@ -88,10 +88,9 @@ body {
 }
 
 .photo {
-  width: 320px;
+  width: 350px;
   height: 250px;
   object-fit: cover;
-  border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   flex-shrink: 0;
   margin: 10px;
